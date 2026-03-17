@@ -20,7 +20,7 @@ managed = true
 dev-dependencies = []
 
 [tool.rye.scripts]
-main = "python3 -m src.gauss.main"
+main = "python3 -m src.gauss.gauss"
 test = "python3 -m src.gauss.table"
 
 
